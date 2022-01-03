@@ -13,7 +13,7 @@ are at the same frequency as their analogue counterparts
 - Creating waveforms or pulses of various shapes to feed through the filters or transforms
 
 The documentation on basic creation of analog filter designs and their transformation into
-digital (sampled) equivalent filters is given [[here|Analog-and-Digital-Filters.md]].
+digital (sampled) equivalent filters is given [[here|Analog-and-Digital-Filters]].
 
 The description on how to use the waveform generation libraries is given [here](wiki/waveforms.md).
 
