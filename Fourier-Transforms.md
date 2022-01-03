@@ -1,6 +1,6 @@
 # Fourier Transform Libraries
 
-The library contains a class named `FastFourierTransform` That is able to perform forward and
+The library contains a class named `FastFourierTransform` that is able to perform forward and
 inverse digital Fourier transforms with a number of different variations.
 
 A digital Fourier transform takes a sequence of input samples, assumed to be periodically spaced,
