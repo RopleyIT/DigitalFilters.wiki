@@ -21,6 +21,8 @@ The description on how to use the forward and inverse fast Fourier transform lib
 
 To use windowing functions of various types for reducing spectral leakage in filters and Fourier transforms, see the [[Windowing Functions]] page.
 
+To discover how to plot graphs of your waveforms or their spectra, see [[Waveforms and Spectrum Plotting]].
+
 ## Footnote
 Please note that this is ongoing work which you are welcome to use, or to make suggestions for improvements. rather than a completed product in support. Once a comprehensive
 set of library classes and methods has been assembled, documentation on how to use the classes will
