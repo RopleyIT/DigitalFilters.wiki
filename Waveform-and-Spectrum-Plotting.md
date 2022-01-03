@@ -23,7 +23,7 @@ The actual points on each graph are captured as `System.Drawing.PointF` objects,
 the System.Drawing namespace must be referenced from any application that uses the library.
 
 ```
-public static string PlotGraphs(IEnumerable<IEnumerable<PointF>> points, int width, int height, string color = null)
+public static string PlotGraphs(IEnumerable<IEnumerable<PointF>> points, int width, int height, string color=null)
 ```
 Via its `points` parameter, this method is passed a sequence of `PointF` sequences where each `PointF` sequence represents
 the points on one of the set of graphs to be plotted.
@@ -37,7 +37,7 @@ graphs in the plot. Leaving this parameter at its default value of `null` causes
 preloaded colours to be used, one for each plot on the graph.
 
 ```
-public static string PlotGraph(IEnumerable<PointF> points, int width, int height, string color = null)
+public static string PlotGraph(IEnumerable<PointF> points, int width, int height, string color=null)
 ```
 This helper method allows you to plot a single graph more easily, so that you don't have to create a list of lists
 structure to contain a single point sequence in a collection of point sequences. The graph colour will
@@ -51,7 +51,7 @@ as JPEG, BMP, PNG, or GIF formatted image files.
 In every other respect, the `Plot` class provides the same services as the `SvgGraph` class.
 
 ```
-public static Image PlotGraphs(IEnumerable<IEnumerable<PointF>> points, int width, int height, Color? color = null)
+public static Image PlotGraphs(IEnumerable<IEnumerable<PointF>> points, int width, int height, Color? color=null)
 ```
 As for the `SvgGraph` class, this method takes a sequence of point sequences and renders them as separate graphs
 sharing common axes. The axes are scaled and annotated so that they occupy the full width and height of the
@@ -64,7 +64,7 @@ last parameter is a colour value as specified for a `Systemn.Drwaing.Color` data
 `SvgGraph` class, where a character string name for a standard web colour was provided.
 
 ```
-public static Image PlotGraph(IEnumerable<PointF> points, int width, int height, Color? color = null)
+public static Image PlotGraph(IEnumerable<PointF> points, int width, int height, Color? color=null)
 ```
 This helper method allows you to plot a single graph more easily, so that you don't have to create a list of lists
 structure to contain a single point sequence in a collection of point sequences. The graph colour will
