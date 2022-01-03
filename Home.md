@@ -13,11 +13,13 @@ are at the same frequency as their analogue counterparts
 - Creating waveforms or pulses of various shapes to feed through the filters or transforms
 
 The documentation on basic creation of analog filter designs and their transformation into
-digital (sampled) equivalent filters is given [[here|Analogue and Digital Filters]].
+digital (sampled) equivalent filters is given in the [[Analogue and Digital Filters]] page.
 
-The description on how to use the waveform generation libraries is given [here](wiki/waveforms.md).
+The description on how to create sample waveforms or pulse shapes is given in the page [[Waveform Generation Libraries]].
 
-The description on how to use the forward and inverse fast Fourier transform libraries is available [here](wiki/ff.md)
+The description on how to use the forward and inverse fast Fourier transform libraries is available via the link [[Fourier Transforms]].
+
+To use windowing functions of various types for reducing spectral leakage in filters and Fourier transforms, see the [[Windowing Functions]] page.
 
 ## Footnote
 Please note that this is ongoing work which you are welcome to use, or to make suggestions for improvements. rather than a completed product in support. Once a comprehensive
